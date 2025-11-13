@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Kart Sayfasi</title>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    
+    }
+  </style>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#2b8cee",
+            "background-light": "#f6f7f8",
+            "background-dark": "#101922",
+          },
+          fontFamily: {
+            "display": ["Newsreader", "sans-serif"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.5rem",
+            "lg": "1rem",
+            "xl": "1.5rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col bg-background-light dark:bg-background-dark">
+
+<div class="flex items-center p-4 pb-2 justify-between">
+<div class="flex size-12 shrink-0 items-center justify-center text-zinc-900 dark:text-white">
+<span class="material-symbols-outlined text-3xl">
+          arrow_back
+        </span>
+</div>
+<div class="flex size-12 shrink-0 items-center justify-center text-zinc-900 dark:text-white">
+<span class="material-symbols-outlined text-3xl">
+          more_vert
+        </span>
+</div>
+</div>
+<div class="flex-grow flex flex-col">
+<div class="px-4">
+<div class="w-full bg-center bg-no-repeat bg-cover flex flex-col justify-end overflow-hidden rounded-xl min-h-80" data-alt="Abstract vibrant gradient with swirls of blue and purple" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCZ7k2ujPR3j5sahZTw7z-djgq-zwgdfO3MncoTZfc1_-xLodoBMJeYRa-9ecXZfo4s-zmLwswEnb8chhX06hpyl7Z0VWohYpLymT-9gLUiwsTR4zgF0czsLtDTk3MLxeJz-3Jkb8O-2UoPJIr0zapgYXNEPdOjRVetc6YduzboDFlyxPbvgf5Y6p6pD_DEU_WNsRwdB8XvXrNCwY-wZI2tE2mVjO22hxaxNvwifOIKhKsjy4kd3CyGXNZczw1o4_eBt9yVwKm2gTE");'></div>
+</div>
+<h1 class="text-zinc-900 dark:text-white tracking-light text-[32px] font-bold leading-tight px-4 text-left pb-3 pt-6">İçerik Başlığı</h1>
+
+<p class="text-zinc-700 dark:text-zinc-300 text-base font-normal leading-relaxed pb-3 pt-1 px-4 flex-grow">
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed non risus. Suspendisse lectus tortor, dignissim sit amet, adipiscing nec, ultricies sed, dolor. Cras elementum ultrices diam. Maecenas ligula massa, varius a, semper congue, euismod non, mi. Proin porttitor, orci nec nonummy molestie, enim est eleifend mi, non fermentum diam nisl sit amet erat. Duis semper. Duis arcu massa, scelerisque vitae, consequat in, pretium a, enim. Pellentesque congue. Ut in risus volutpat libero pharetra tempor.
+        <br/><br/>
+        Cras vestibulum bibendum augue. Praesent egestas leo in pede. Praesent blandit odio eu enim. Pellentesque sed dui ut augue blandit sodales. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae; Aliquam nibh. Mauris ac mauris sed pede pellentesque fermentum. Maecenas adipiscing ante non diam.
+      </p>
+</div>
+<div class="sticky bottom-0 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm pt-4 pb-6">
+<div class="flex flex-1 gap-3 px-4 justify-between">
+<button class="flex flex-1 min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-xl h-12 px-5 bg-[#dc3545] text-white text-base font-bold leading-normal tracking-[0.015em]">
+<span class="truncate">Reddet</span>
+</button>
+<button class="flex flex-1 min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-xl h-12 px-5 bg-[#28a745] text-white text-base font-bold leading-normal tracking-[0.015em]">
+<span class="truncate">Onayla</span>
+</button>
+</div>
+</div>
+</div>
+</body></html>
